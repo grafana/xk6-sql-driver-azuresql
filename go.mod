@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/grafana/xk6-sql v1.2.4
-	github.com/microsoft/go-mssqldb v1.11.2
+	github.com/microsoft/go-mssqldb v1.12.0
 )
 
 require (
