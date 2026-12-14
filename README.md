@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> **This extension is no longer maintained by Grafana Labs.** You're welcome to fork it and continue its development under your own namespace.
+
 # xk6-sql-driver-azuresql
 
 Database driver extension for [xk6-sql](https://github.com/grafana/xk6-sql) k6 extension to support Microsoft Azure SQL database.
